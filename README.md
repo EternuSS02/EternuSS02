@@ -1,11 +1,11 @@
 # Hi, I'm Kacper Orłowski 👋
 
-**Software developer**. I keep a housing cooperative running (helpdesk, website maintenance and print), and before that I worked in logistics on SAP S/4HANA. I'm studying Informatics, Business Application Programmer track, at WSB-NLU.
+**Software developer**
 
-- 💼 Technical Reference Specialist at Chełmska Spółdzielnia Mieszkaniowa: IT helpdesk for staff, workstations, printers and peripherals, the Joomla website and in-house print
-- 📦 Previously Logistics at Mondi Dorohusk: worked on the first rollout of a local outsourcing feature in SAP S/4HANA with global IT teams in Poland and Vietnam
-- 🌐 Built Ex Oriente Lux House Gigs, a WordPress site for the home-concert foundation I co-run with my dad
-- 🔎 Building Lupa, a brand studio for local businesses, and my portfolio in React, Tailwind CSS and Express
+- 💼 Currently IT helpdesk for staff, workstations, printers and peripherals, website maintenance and in-house print
+- 📦 Previously worked on the first rollout of a local outsourcing feature in SAP S/4HANA with global IT teams in Poland and Vietnam
+- 🌐 Built Ex Oriente Lux House Gigs, a WordPress site for the home-concert foundation I co-host
+- 🔎 Right now working on Lupa, a brand studio for local businesses, and my portfolio in React, Tailwind CSS and Express
 - 🌱 Learning C#, .NET, GDScript, Git, Docker and PostgreSQL
 - ⚡ Fun fact: I love playing instruments in my free time
 - 📄 My CV
