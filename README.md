@@ -1,17 +1,15 @@
 # Hi, I'm Kacper Orłowski 👋
 
-**Software developer with real-world IT roots.** I keep a housing cooperative running (helpdesk, website maintenance and print), and before that I worked in logistics on **SAP S/4HANA**. I'm studying Informatics, Business Application Programmer track, at WSB-NLU.
+**Software developer**. I keep a housing cooperative running (helpdesk, website maintenance and print), and before that I worked in logistics on SAP S/4HANA. I'm studying Informatics, Business Application Programmer track, at WSB-NLU.
 
-- 💼 **Technical Reference Specialist** at Chełmska Spółdzielnia Mieszkaniowa: IT helpdesk for staff, workstations, printers and peripherals, the Joomla website and in-house print
-- 📦 Previously **Logistics** at Mondi Dorohusk: goods movements, stock and deliveries in SAP S/4HANA
-- 🌐 Built **[Ex Oriente Lux House Gigs](https://zkulturanawschod.org.pl)**, a WordPress site for the home-concert foundation I co-run with my dad
-- 🔎 Building **Lupa**, a brand studio for local businesses, and my portfolio in React, Tailwind CSS and Express
+- 💼 Technical Reference Specialist at Chełmska Spółdzielnia Mieszkaniowa: IT helpdesk for staff, workstations, printers and peripherals, the Joomla website and in-house print
+- 📦 Previously Logistics at Mondi Dorohusk: worked on the first rollout of a local outsourcing feature in SAP S/4HANA with global IT teams in Poland and Vietnam
+- 🌐 Built Ex Oriente Lux House Gigs, a WordPress site for the home-concert foundation I co-run with my dad
+- 🔎 Building Lupa, a brand studio for local businesses, and my portfolio in React, Tailwind CSS and Express
 - 🌱 Learning C#, .NET, GDScript, Git, Docker and PostgreSQL
 - ⚡ Fun fact: I love playing instruments in my free time
-- 📄 [My CV](https://drive.google.com/file/d/1PoFWrmnem5Szk0p5cvIH0Kv3HZyqlSRv/view?usp=sharing)
-<!-- Add when the portfolio is live:
-- 🖥️ Portfolio: https://your-domain
--->
+- 📄 My CV
+<!-- Add when the portfolio is live: - 🖥️ Portfolio: https://your-domain -->
 
 ### Connect with me
 
