@@ -15,7 +15,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kacper-or%C5%82owski/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/k.orlos/)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/k_orlowski)
 [![Email](https://img.shields.io/badge/Email-k.orlowski2002%40gmail.com-D9D368?style=for-the-badge&logo=gmail&logoColor=black)](mailto:k.orlowski2002@gmail.com)
 
 ### Languages and tools
