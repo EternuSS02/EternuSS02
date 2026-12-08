@@ -8,7 +8,7 @@
 - 🔎 Right now working on Lupa, a brand studio for local businesses, and my portfolio in React, Tailwind CSS and Express
 - 🌱 Learning C#, .NET, GDScript, Git, Docker and PostgreSQL
 - ⚡ Fun fact: I love playing instruments in my free time
-- 📄 My CV
+- 📄 <a href = "https://drive.google.com/file/d/1tv7zOLsCMcwbPlzs656-oQLTb3op1IWq/view?usp=sharing"> My CV  </a>
 - 🖥️ Portfolio: https://orlowski-dev.vercel.app/ **[Work in progress]**
 
 ### Connect with me
