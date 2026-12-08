@@ -9,7 +9,7 @@
 - 🌱 Learning C#, .NET, GDScript, Git, Docker and PostgreSQL
 - ⚡ Fun fact: I love playing instruments in my free time
 - 📄 My CV
-<!-- Add when the portfolio is live: - 🖥️ Portfolio: https://your-domain -->
+- 🖥️ Portfolio: https://orlowski-dev.vercel.app/ **[Work in progress]**
 
 ### Connect with me
 
